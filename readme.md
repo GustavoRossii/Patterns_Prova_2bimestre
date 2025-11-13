@@ -55,7 +55,7 @@ Uma empresa financeira precisa de um sistema que calcule métricas de risco usan
 ### Descrição do Problema
 Integrar sistema moderno com API bancária legada que possui interface incompatível, tipos obsoletos e campos obrigatórios ausentes na interface nova.
 
-### ✅ Por que Adapter?
+### Por que Adapter?
 
 #### Vantagens Específicas:
 
@@ -103,7 +103,7 @@ Integrar sistema moderno com API bancária legada que possui interface incompat�
 ### Descrição do Problema
 Modelar sistema de controle de usina nuclear com 5 estados complexos, validações específicas por estado, transições bidirecionais e unidirecionais, e modo manutenção.
 
-### ✅ Por que State?
+### Por que State?
 
 #### Vantagens Específicas:
 
